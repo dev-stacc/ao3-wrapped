@@ -1,3 +1,5 @@
+namespace AO3W.Application.Auth;
+
 public interface IPasswordHasher
 {
   string Hash(string password);
